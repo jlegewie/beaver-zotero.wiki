@@ -1,4 +1,4 @@
-This error means the file or attachment hasn't been properly synchronized with Beaver. Here's how to resolve it:
+Follow these steps to address any syncing errors with Beaver:
 
 ### Step 1: Sync your data
 
