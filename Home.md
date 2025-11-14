@@ -1,5 +1,7 @@
 # Beaver Documentation
 
+- [How does file processing and page balance work?](File-processing-and-page-balance)
+
 More coming soon
 
 ## Troubleshooting
